@@ -1,4 +1,0 @@
-streamlit
-flwr>=1.8
-numpy
-pandas
